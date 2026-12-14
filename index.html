@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="A cinematic particle and pixel photo reveal.">
+  <title>Pixel Reveal — Particle Photo Effect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><span class="brand-mark">✦</span> PIXEL<span>REVEAL</span></div>
+      <p>Watch scattered pixels come together to form a photograph.</p>
+    </header>
+    <section class="stage-wrap">
+      <div class="stage" id="stage">
+        <canvas id="canvas" aria-label="Photo assembling from scattered colored particles"></canvas>
+        <div class="placeholder" id="placeholder">
+          <div class="placeholder-icon">✧</div>
+          <h1>A picture made of particles.</h1>
+          <p>Press Assemble photo to watch the image form.</p>
+        </div>
+        <div class="progress"><div id="progressFill"></div></div>
+      </div>
+      <div class="status"><span id="statusText">LOADING PHOTO</span><span id="percent">0%</span></div>
+    </section>
+    <section class="controls">
+      <label class="upload" for="imageInput">＋ Choose photo</label>
+      <input id="imageInput" type="file" accept="image/*">
+      <button id="revealBtn" class="primary">✦ Assemble photo</button>
+      <button id="resetBtn" class="secondary">↺ Reset</button>
+      <div class="setting">
+        <label for="pixelSize">Particle size <strong id="pixelValue">8 px</strong></label>
+        <input id="pixelSize" type="range" min="3" max="18" value="8">
+      </div>
+    </section>
+    <footer>Particle assembly effect · Your photo stays in your browser · GitHub Pages ready</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
