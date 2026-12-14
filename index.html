@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="A cinematic pixel-by-pixel photo reveal.">
+  <title>Pixel Reveal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><span class="brand-mark">▦</span> PIXEL<span>REVEAL</span></div>
+      <p>Every picture has a thousand little pieces.</p>
+    </header>
+
+    <section class="stage-wrap">
+      <div class="stage" id="stage">
+        <canvas id="canvas" aria-label="Your image appearing pixel by pixel"></canvas>
+        <div class="placeholder" id="placeholder">
+          <div class="placeholder-icon">▧</div>
+          <h1>Your photo, pixel by pixel.</h1>
+          <p>Choose an image, then press Reveal.</p>
+        </div>
+        <div class="progress"><div id="progressFill"></div></div>
+      </div>
+      <div class="status"><span id="statusText">READY TO REVEAL</span><span id="percent">0%</span></div>
+    </section>
+
+    <section class="controls">
+      <label class="upload" for="imageInput">＋ Choose photo</label>
+      <input id="imageInput" type="file" accept="image/*">
+      <button id="revealBtn" class="primary">▶ Reveal pixels</button>
+      <button id="resetBtn" class="secondary">↺ Reset</button>
+      <div class="setting">
+        <label for="pixelSize">Pixel size <strong id="pixelValue">8 px</strong></label>
+        <input id="pixelSize" type="range" min="2" max="24" value="8">
+      </div>
+    </section>
+    <footer>Made for the web · Works on desktop and mobile · No libraries required</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
