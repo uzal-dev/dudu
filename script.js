@@ -121,5 +121,5 @@ photo.onload = () => {
   resizeCanvas();
 };
 
-photo.src = 'assets/photo.jpeg';
+photo.src = 'assets/IMG_20261020_122435_713.jpg';
 window.addEventListener('resize', resizeCanvas);
